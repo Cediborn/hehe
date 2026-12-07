@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
   },
   appName: {
     color: "#FFFFFF",
-    fontSize: 48, 
+    fontSize: 48,
     fontWeight: "bold",
     letterSpacing: 3,
   },
