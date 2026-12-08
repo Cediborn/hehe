@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#000000",
   },
   backgroundImage: {
-    opacity: 0.6,
+    opacity: 0.5,
   },
   safeArea: {
     flex: 1,
